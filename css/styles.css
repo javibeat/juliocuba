@@ -170,6 +170,23 @@ img, video {
   object-position: center 15%;
 }
 
+/* Cut-out portrait: show it whole on wide screens instead of cropping the head */
+@media screen and (min-width: 901px) {
+  .hero__bg--contain {
+    background: #000;
+  }
+
+  .hero__bg--contain img {
+    object-fit: contain;
+    object-position: center top;
+  }
+}
+
+/* Group photos: keep the picture in the upper part so the title never covers faces */
+.hero__bg--top {
+  bottom: 32%;
+}
+
 .hero__overlay {
   position: absolute;
   inset: 0;
@@ -183,6 +200,16 @@ img, video {
   z-index: 1;
 }
 
+
+.hero__overlay--top {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 10, 10, 0.35) 0%,
+    rgba(10, 10, 10, 0.1) 22%,
+    rgba(10, 10, 10, 0.35) 45%,
+    rgba(10, 10, 10, 1) 67%
+  );
+}
 
 .hero__content {
   position: relative;
@@ -863,6 +890,21 @@ img, video {
   grid-template-columns: repeat(2, 1fr);
 }
 
+.reel-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+  list-style: none;
+}
+
+.reel-list .contact-card {
+  height: 100%;
+  justify-content: flex-start;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
 .service-card {
   padding: 40px 28px;
   background: var(--bg-glass);
@@ -1081,6 +1123,36 @@ img, video {
   font-size: 0.7rem;
   letter-spacing: 0.1em;
   color: var(--text-dim);
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  margin-bottom: 20px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.footer__nav span,
+.footer__nav a {
+  padding: 6px 0;
+}
+
+.footer__nav a,
+.text-link {
+  color: var(--gold);
+}
+
+.footer__nav a:hover,
+.text-link:hover {
+  color: var(--gold-light);
+  text-decoration: underline;
+}
+
+.footer__nav a[aria-current] {
+  color: var(--text-primary);
 }
 
 .footer__credit {
