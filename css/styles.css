@@ -859,6 +859,10 @@ img, video {
   gap: 20px;
 }
 
+.services-grid--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .service-card {
   padding: 40px 28px;
   background: var(--bg-glass);
