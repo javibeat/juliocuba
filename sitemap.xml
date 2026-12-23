@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://juliocuba.es/</loc>
-        <lastmod>2026-11-11</lastmod>
+        <lastmod>2026-12-23</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/"/>
@@ -25,24 +25,74 @@
         <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/"/>
     </url>
     <url>
+        <loc>https://juliocuba.es/wedding-violinist-spain/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-spain/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-para-bodas/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-spain/"/>
+    </url>
+    <url>
         <loc>https://juliocuba.es/es/violinista-para-bodas/</loc>
         <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-spain/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-para-bodas/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-spain/"/>
+    </url>
+    <url>
+        <loc>https://juliocuba.es/wedding-violinist-mallorca/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-mallorca/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-mallorca/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-mallorca/"/>
     </url>
     <url>
         <loc>https://juliocuba.es/es/violinista-bodas-mallorca/</loc>
         <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-mallorca/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-mallorca/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-mallorca/"/>
+    </url>
+    <url>
+        <loc>https://juliocuba.es/wedding-violinist-marbella/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-marbella/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-marbella/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-marbella/"/>
     </url>
     <url>
         <loc>https://juliocuba.es/es/violinista-bodas-marbella/</loc>
         <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-marbella/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-marbella/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-marbella/"/>
+    </url>
+    <url>
+        <loc>https://juliocuba.es/wedding-violinist-granada/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-granada/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-granada/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-granada/"/>
     </url>
     <url>
         <loc>https://juliocuba.es/es/violinista-bodas-granada/</loc>
         <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-granada/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-granada/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-granada/"/>
+    </url>
+    <url>
+        <loc>https://juliocuba.es/wedding-violinist-ibiza/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-ibiza/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-ibiza/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-ibiza/"/>
     </url>
     <url>
         <loc>https://juliocuba.es/es/violinista-bodas-ibiza/</loc>
         <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/wedding-violinist-ibiza/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/violinista-bodas-ibiza/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/wedding-violinist-ibiza/"/>
     </url>
     <url>
         <loc>https://juliocuba.es/press.html</loc>
