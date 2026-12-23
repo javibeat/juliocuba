@@ -5,156 +5,243 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <!-- Primary Meta Tags -->
-    <title>Promo Videos | Julio Cuba - Electric Violinist Dubai & Europe</title>
-    <meta name="title" content="Promo Videos | Julio Cuba - Electric Violinist Dubai & Europe">
-    <meta name="description"
-        content="Watch Julio Cuba's electric violin performances at luxury events. Download promo videos, photos and media assets for bookings and press.">
+    <title>Videos | Julio Cuba, Electric Violinist Live</title>
+    <meta name="description" content="Watch Julio Cuba play electric violin live in Dubai, Nantes and at Nikki Beach, and download the logo animations for your event.">
     <meta name="author" content="Julio Cuba">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <link rel="canonical" href="https://juliocuba.es/video.html">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="video.other">
+    <link rel="alternate" hreflang="en" href="https://juliocuba.es/video.html">
+    <link rel="alternate" hreflang="es" href="https://juliocuba.es/es/videos/">
+    <link rel="alternate" hreflang="x-default" href="https://juliocuba.es/video.html">
+
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://juliocuba.es/video.html">
-    <meta property="og:title" content="Promo Videos | Julio Cuba - Electric Violinist">
-    <meta property="og:description" content="Watch Julio Cuba's electric violin performances at luxury events.">
-    <meta property="og:image" content="https://juliocuba.es/assets/images/julio.webp">
+    <meta property="og:title" content="Videos | Julio Cuba, Electric Violinist Live">
+    <meta property="og:description" content="Watch Julio Cuba play electric violin live in Dubai, Nantes and at Nikki Beach, and download the logo animations for your event.">
+    <meta property="og:image" content="https://juliocuba.es/assets/images/julio-og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Julio Cuba playing electric violin">
     <meta property="og:locale" content="en_GB">
+    <meta property="og:locale:alternate" content="es_ES">
     <meta property="og:site_name" content="Julio Cuba">
-
-    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://juliocuba.es/video.html">
-    <meta name="twitter:title" content="Promo Videos | Julio Cuba - Electric Violinist">
-    <meta name="twitter:description" content="Watch Julio Cuba's electric violin performances at luxury events.">
-    <meta name="twitter:image" content="https://juliocuba.es/assets/images/julio.webp">
 
-    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/images/logo1.png">
     <link rel="apple-touch-icon" href="assets/images/logo1.png">
 
-    <!-- Preload -->
-    <link rel="preload" href="css/styles.css" as="style">
-    <link rel="preload" href="assets/images/julio.webp" as="image">
+    <style>
+      *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+      body{font-family:"Outfit",-apple-system,system-ui,sans-serif;color:#fff;background:#0a0a0a;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+      a{text-decoration:none;color:inherit}
+      img,video{display:block;max-width:100%}
+      .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:transparent}
+      .nav__inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:64px}
+      .nav__logo{height:28px;width:auto;opacity:.9}
+      .nav__links{display:flex;gap:32px;list-style:none}
+      .nav__link{font-size:.7rem;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+      .nav__hamburger{display:none}
+      .hero{position:relative;height:100vh;height:100dvh;display:flex;align-items:flex-end;justify-content:center;text-align:center;overflow:hidden;padding-bottom:60px}
+      .hero__bg{position:absolute;inset:0;z-index:0}
+      .hero__bg img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+      .hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.2) 0%,rgba(10,10,10,.15) 30%,rgba(10,10,10,.5) 55%,rgba(10,10,10,.95) 100%);z-index:1}
+      .hero__content{position:relative;z-index:3;max-width:850px;padding:0 24px}
+      .hero__label{display:inline-block;font-size:.72rem;font-weight:500;letter-spacing:.35em;text-transform:uppercase;color:#c9a84c;margin-bottom:20px}
+      .hero__title{font-family:"Cormorant Garamond","Times New Roman",Georgia,serif;font-size:clamp(2.2rem,5.5vw,4.5rem);font-weight:300;font-style:italic;line-height:1.15;color:#fff;margin-bottom:24px}
+      .hero__title strong{font-weight:500;font-style:normal;color:#e4cc7a}
+      .hero__subtitle{font-size:clamp(.92rem,1.6vw,1.1rem);font-weight:300;line-height:1.75;color:rgba(255,255,255,.85);max-width:600px;margin:0 auto 36px}
+      .hero__cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+      .btn{display:inline-flex;align-items:center;padding:14px 32px;font-size:.72rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;border:1px solid #c9a84c;color:#c9a84c;background:transparent;cursor:pointer}
+      .btn--filled{background:#c9a84c;color:#0a0a0a}
+      .mobile-menu{display:none}
+      @media(max-width:900px){.nav__links{display:none!important}.nav__hamburger{display:flex;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;z-index:10000;position:relative}.nav__hamburger span{width:22px;height:1.5px;background:#fff}.hero{padding-bottom:40px}.hero__content{padding:0 20px}.hero__title{font-size:clamp(1.6rem,6vw,2.4rem)}.hero__cta .btn{padding:12px 24px;font-size:.68rem}.mobile-menu{display:block;position:fixed;top:0;left:0;width:100%;height:100%;background:#000;z-index:9999;opacity:0;visibility:hidden}}
+    </style>
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Outfit:wght@300;400;500&display=optional" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Outfit:wght@300;400;500&display=optional"></noscript>
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="css/styles.css"></noscript>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://juliocuba.es/#person",
+      "name": "Julio Cuba",
+      "url": "https://juliocuba.es/",
+      "image": "https://juliocuba.es/assets/images/julio.jpg",
+      "jobTitle": [
+        "Electric Violinist",
+        "Music Producer"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://juliocuba.es/video.html#webpage",
+      "url": "https://juliocuba.es/video.html",
+      "name": "Videos | Julio Cuba, Electric Violinist Live",
+      "description": "Watch Julio Cuba play electric violin live in Dubai, Nantes and at Nikki Beach, and download the logo animations for your event.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://juliocuba.es/#website"
+      },
+      "about": {
+        "@id": "https://juliocuba.es/#person"
+      },
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://juliocuba.es/video.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://juliocuba.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Videos",
+          "item": "https://juliocuba.es/video.html"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://juliocuba.es/#video-live",
+      "name": "Julio Cuba live: electric violin in Dubai",
+      "description": "Julio Cuba playing electric violin live at the Burj Al Arab, Dubai beach clubs, yachts and stages. Season 2026/27 in Dubai.",
+      "thumbnailUrl": "https://juliocuba.es/assets/images/julio-video-poster.jpg",
+      "uploadDate": "2026-11-11",
+      "duration": "PT1M15S",
+      "contentUrl": "https://juliocuba.es/assets/videos/julio-cuba-live.mp4",
+      "creator": {
+        "@id": "https://juliocuba.es/#person"
+      }
+    }
+  ]
+}
+    </script>
 </head>
 
 <body>
-    <!-- NAVBAR_START -->
-    <nav class="navbar" role="navigation" aria-label="Main navigation" id="main-navbar">
-    <a href="index.html" data-page="index">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
-            aria-hidden="true">
-            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
-        </svg>
-        HOME
-    </a>
-    <a href="press.html" data-page="press">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
-            aria-hidden="true">
-            <path
-                d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
-        </svg>
-        PRESS
-    </a>
-    <a href="redes.html" data-page="redes">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
-            aria-hidden="true">
-            <path
-                d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
-        </svg>
-        CONTACT
-    </a>
-    <a href="video.html" data-page="video" class="active" aria-current="page">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
-            aria-hidden="true">
-            <path
-                d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z" />
-        </svg>
-        PROMO
-    </a>
-</nav>
-    <!-- NAVBAR_END -->
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="./" aria-label="Julio Cuba, home">
+                <picture>
+                    <source srcset="assets/images/logo1.webp" type="image/webp">
+                    <img class="nav__logo" src="assets/images/logo1.png" alt="Julio Cuba" width="120" height="28">
+                </picture>
+            </a>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="./" class="nav__link">Home</a></li>
+                <li><a href="press.html" class="nav__link">Press</a></li>
+                <li><a href="video.html" class="nav__link" aria-current="page">Videos</a></li>
+                <li><a href="redes.html" class="nav__link">Contact</a></li>
+                <li><a href="es/videos/" class="nav__link" hreflang="es" lang="es" aria-label="Versión en español">ES</a></li>
+            </ul>
+            <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
 
-    <main class="page page--center">
-        <section class="slider" aria-label="Promotional videos and images gallery">
-            <div class="slider-content">
-                <article class="slider-item">
-                    <div class="media-container">
-                        <video controls preload="metadata" playsinline>
-                            <source src="assets/videos/3.mp4" type="video/mp4">
-                            Your browser does not support the video element.
-                        </video>
-                    </div>
-                    <a href="assets/videos/3.mp4" download="Julio_Cuba_Promo_1.mp4"
-                        class="download-button">Download</a>
-                </article>
-                <article class="slider-item">
-                    <div class="media-container">
-                        <video controls preload="none" playsinline>
-                            <source src="assets/videos/2.mp4" type="video/mp4">
-                            Your browser does not support the video element.
-                        </video>
-                    </div>
-                    <a href="assets/videos/2.mp4" download="Julio_Cuba_Promo_2.mp4"
-                        class="download-button">Download</a>
-                </article>
-                <article class="slider-item">
-                    <div class="media-container">
-                        <video controls preload="none" playsinline>
-                            <source src="assets/videos/1.mp4" type="video/mp4">
-                            Your browser does not support the video element.
-                        </video>
-                    </div>
-                    <a href="assets/videos/1.mp4" download="Julio_Cuba_Promo_3.mp4"
-                        class="download-button">Download</a>
-                </article>
-                <article class="slider-item">
-                    <div class="media-container">
-                        <picture>
-                            <source srcset="assets/images/logo1.webp" type="image/webp">
-                            <img src="assets/images/logo1.png" alt="Julio Cuba official logo" loading="lazy"
-                                width="400" height="189">
-                        </picture>
-                    </div>
-                    <a href="assets/images/logo1.png" download="Julio_Cuba_Logo.png"
-                        class="download-button">Download</a>
-                </article>
-                <article class="slider-item">
-                    <div class="media-container">
-                        <picture>
-                            <source srcset="assets/images/julio.webp" type="image/webp">
-                            <img src="assets/images/julio.jpg"
-                                alt="Julio Cuba performing electric violin at a luxury event" loading="lazy"
-                                width="700" height="495">
-                        </picture>
-                    </div>
-                    <a href="assets/images/julio.jpg" download="Julio_Cuba_Photo.jpg"
-                        class="download-button">Download</a>
-                </article>
-                <article class="slider-item">
-                    <div class="media-container">
-                        <img src="assets/images/julio-full.png"
-                            alt="Julio Cuba — full body promotional photo with electric violin" loading="lazy"
-                            width="700" height="auto">
-                    </div>
-                    <a href="assets/images/julio-full.png" download="Julio_Cuba_Photo_PNG.png"
-                        class="download-button">Download</a>
-                </article>
-            </div>
-            <div class="slider-nav-buttons">
-                <button class="prev" aria-label="Previous slide">&#10094;</button>
-                <button class="next" aria-label="Next slide">&#10095;</button>
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-menu__nav">
+            <a href="./" class="mobile-menu__link">Home</a>
+            <a href="press.html" class="mobile-menu__link">Press</a>
+            <a href="video.html" class="mobile-menu__link" aria-current="page">Videos</a>
+            <a href="redes.html" class="mobile-menu__link">Contact</a>
+            <a href="es/videos/" class="mobile-menu__link" hreflang="es" lang="es">Español</a>
+        </nav>
+    </div>
+
+    <main>
+        <section class="section section--page">
+            <div class="section__inner">
+                <div class="services-header">
+                    <span class="section__label">Videos</span>
+                    <h1 class="contact__title">Julio Cuba <em>live</em></h1>
+                    <p class="section__text">Watch him in Dubai, in France and at Nikki Beach.</p>
+                </div>
+                <video class="live-video" controls preload="none" playsinline poster="assets/images/julio-video-poster.jpg" width="720" height="1280" aria-label="Julio Cuba live in Dubai">
+                    <source src="assets/videos/julio-cuba-live.mp4" type="video/mp4">
+                </video>
             </div>
         </section>
+
+        <section class="section section--alt">
+            <div class="section__inner">
+                <h2 class="section__title page-subtitle">More <em>performances</em></h2>
+                <ul class="reel-list reveal">
+                    <li><a href="https://www.youtube.com/watch?v=8XxRgArGk8E" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>Nantes, France</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=uFDEBhO1TCo" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>With Romeo Santos at Nikki Beach St. Barth</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=LlTk7Gpy28o" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>Renaissance Tour 2018</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=ML2Qgv7npAE" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>Cuban Mojito Party at Nikki Beach</a></li>
+                </ul>
+                <ul class="reel-list reveal">
+                    <li><a href="https://www.instagram.com/reel/Dg_wM-wt9aj/" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>His best-known finale: breaking the bow (Attiko, Dubai)</a></li>
+                    <li><a href="https://www.instagram.com/reel/DgpiGBFOpNf/" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>Violin and house with the crowd</a></li>
+                    <li><a href="https://www.instagram.com/reel/C0yCc81SkRz/" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>A night at Attiko, Dubai</a></li>
+                    <li><a href="https://www.instagram.com/p/B-pD0GXHJn6/" target="_blank" rel="noopener noreferrer" class="contact-card"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>Live in Granada</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section__inner">
+                <h2 class="section__title page-subtitle">Logo <em>animations</em></h2>
+                <div class="videos-row reveal">
+                    <div class="video-card">
+                        <video controls preload="none" playsinline aria-label="Julio Cuba">
+                            <source src="assets/videos/3.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-card__info">
+                            <span class="video-card__title">Julio Cuba</span>
+                            <a href="assets/videos/3.mp4" download="Julio_Cuba_Logo_Animation.mp4" class="video-card__download">Download</a>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <video controls preload="none" playsinline aria-label="Rasus Entertainment">
+                            <source src="assets/videos/2.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-card__info">
+                            <span class="video-card__title">Rasus Entertainment</span>
+                            <a href="assets/videos/2.mp4" download="Rasus_Entertainment_Logo.mp4" class="video-card__download">Download</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
+
+    <footer class="footer">
+        <nav class="footer__nav" aria-label="Site">
+            <a href="press.html">Press</a>
+            <a href="video.html" aria-current="page">Videos</a>
+            <a href="redes.html">Contact</a>
+        </nav>
+        <nav class="footer__nav" aria-label="Weddings by area">
+            <span>Wedding violinist in:</span>
+            <a href="wedding-violinist-spain/">Spain</a>
+            <a href="wedding-violinist-mallorca/">Mallorca</a>
+            <a href="wedding-violinist-marbella/">Marbella</a>
+            <a href="wedding-violinist-granada/">Granada</a>
+            <a href="wedding-violinist-ibiza/">Ibiza</a>
+        </nav>
+        <p class="footer__text">&copy; 2026 Julio Cuba. All rights reserved.</p>
+        <p class="footer__text footer__credit">Website by <a href="https://truelovecreative.es" target="_blank" rel="noopener">TrueLoveCreative</a></p>
+    </footer>
 
     <script src="js/scripts.js" defer></script>
 </body>

@@ -96,14 +96,44 @@
     </url>
     <url>
         <loc>https://juliocuba.es/press.html</loc>
-        <lastmod>2026-11-11</lastmod>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/press.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/prensa/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/press.html"/>
+    </url>
+    <url>
+        <loc>https://juliocuba.es/es/prensa/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/press.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/prensa/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/press.html"/>
     </url>
     <url>
         <loc>https://juliocuba.es/video.html</loc>
-        <lastmod>2026-04-17</lastmod>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/video.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/videos/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/video.html"/>
+    </url>
+    <url>
+        <loc>https://juliocuba.es/es/videos/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/video.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/videos/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/video.html"/>
     </url>
     <url>
         <loc>https://juliocuba.es/redes.html</loc>
-        <lastmod>2026-04-17</lastmod>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/redes.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/contacto/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/redes.html"/>
+    </url>
+    <url>
+        <loc>https://juliocuba.es/es/contacto/</loc>
+        <lastmod>2026-12-23</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://juliocuba.es/redes.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://juliocuba.es/es/contacto/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocuba.es/redes.html"/>
     </url>
 </urlset>
